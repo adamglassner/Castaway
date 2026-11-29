@@ -15,7 +15,7 @@ public partial class App : Application
     /// <summary>Raised after the light/dark palette has been swapped.</summary>
     public static event EventHandler? ThemeChanged;
 
-    /// <summary>Optional first page from the command line: <c>Castaway.exe --page movies</c>.</summary>
+    /// <summary>Optional first page from the command line: <c>CastHawk.exe --page movies</c>.</summary>
     public static string? StartPage { get; private set; }
 
     /// <summary>"0.1.0", from the &lt;Version&gt; in the .csproj (set by build.ps1 / CI).</summary>
@@ -46,7 +46,7 @@ public partial class App : Application
             args.Handled = true;
             if (SelfTest.IsRunning) { SelfTest.RecordUnhandled(args.Exception); return; }
             MessageBox.Show("Something went wrong.\n\n" + args.Exception.Message,
-                "Castaway", MessageBoxButton.OK, MessageBoxImage.Warning);
+                "CastHawk", MessageBoxButton.OK, MessageBoxImage.Warning);
         };
 
         // Follow Windows when the user picked "Match Windows".

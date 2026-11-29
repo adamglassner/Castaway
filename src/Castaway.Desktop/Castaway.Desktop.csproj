@@ -8,13 +8,13 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <LangVersion>latest</LangVersion>
     <RootNamespace>Castaway</RootNamespace>
-    <AssemblyName>Castaway</AssemblyName>
-    <Product>Castaway</Product>
+    <AssemblyName>CastHawk</AssemblyName>
+    <Product>CastHawk</Product>
     <Company>Bytehawk Studio</Company>
     <Authors>Bytehawk Studio</Authors>
-    <Description>Media player for your own movies and shows, streamed from your own Castaway server.</Description>
+    <Description>Media player for your own movies and shows, streamed from your own CastHawk server.</Description>
     <!-- Releasing: change this and push to main. CI builds, tests and publishes GitHub Release v<Version>. -->
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Copyright>© 2026 Bytehawk Studio</Copyright>
     <!-- Lets the project at least restore/compile on non-Windows machines; the app itself is Windows-only. -->
     <EnableWindowsTargeting>true</EnableWindowsTargeting>

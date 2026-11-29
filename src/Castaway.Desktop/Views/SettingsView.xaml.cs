@@ -19,7 +19,7 @@ public partial class SettingsView : UserControl
             _ => ThemeSystem,
         }).IsChecked = true;
 
-        VersionText.Text = $"Castaway {App.VersionText} (preview)";
+        VersionText.Text = $"CastHawk {App.VersionText} (preview)";
         _ready = true;
     }
 

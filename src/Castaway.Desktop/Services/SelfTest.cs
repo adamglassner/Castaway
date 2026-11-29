@@ -7,7 +7,7 @@ using Castaway.Models;
 namespace Castaway.Services;
 
 /// <summary>
-/// Headless checks run by CI: <c>Castaway.exe --self-test result.txt</c>.
+/// Headless checks run by CI: <c>CastHawk.exe --self-test result.txt</c>.
 /// Opens every page in both themes and checks the navigation. Exit code = number of failures.
 /// </summary>
 public static class SelfTest
@@ -49,7 +49,7 @@ public static class SelfTest
 
     public static async Task<int> RunAsync(MainWindow window)
     {
-        Report.AppendLine($"Castaway {App.VersionText} self-test {DateTime.Now:u}");
+        Report.AppendLine($"CastHawk {App.VersionText} self-test {DateTime.Now:u}");
 
         foreach (var theme in new[] { AppTheme.Light, AppTheme.Dark })
         {

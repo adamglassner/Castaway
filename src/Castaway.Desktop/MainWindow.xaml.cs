@@ -19,7 +19,7 @@ public partial class MainWindow : Window
         Instance = this;
 
         NavList.ItemsSource = ModuleCatalog.Sidebar;
-        StatusText.Text = $"Castaway {App.VersionText} (preview) · Bytehawk Studio";
+        StatusText.Text = $"CastHawk {App.VersionText} (preview) · Bytehawk Studio";
 
         _toastTimer.Tick += (_, _) =>
         {

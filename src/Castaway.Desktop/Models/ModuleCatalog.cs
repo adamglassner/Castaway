@@ -1,7 +1,7 @@
 namespace Castaway.Models;
 
 /// <summary>
-/// Every section of Castaway. Home has its own preview page (sample titles); everything
+/// Every section of CastHawk. Home has its own preview page (sample titles); everything
 /// else uses the generic ComingSoonView built from this data.
 /// Add a module here and it appears in the sidebar automatically.
 /// </summary>
@@ -19,8 +19,8 @@ public static class ModuleCatalog
         new()
         {
             Key = "movies", Title = "Movies", Glyph = "", Section = "LIBRARIES", IsLibrary = true,
-            Tagline = "Every movie on your Castaway server.",
-            Description = "Castaway scans your movie folders on the server, matches each file with its poster, year, cast and description, and shows them here as a library you can browse, sort and play from anywhere.",
+            Tagline = "Every movie on your CastHawk server.",
+            Description = "CastHawk scans your movie folders on the server, matches each file with its poster, year, cast and description, and shows them here as a library you can browse, sort and play from anywhere.",
             PrimaryAction = "Add movie folder",
             Kpis = ["Movies", "Unwatched", "Added this week", "Library size"],
             Features =
@@ -37,7 +37,7 @@ public static class ModuleCatalog
         {
             Key = "tv", Title = "TV Shows", Glyph = "", IsLibrary = true,
             Tagline = "Your shows, organized by season and episode.",
-            Description = "Point Castaway at your TV folders and it sorts every episode into shows and seasons, with artwork and episode descriptions. Castaway remembers where you are in every show and lines up the next episode.",
+            Description = "Point CastHawk at your TV folders and it sorts every episode into shows and seasons, with artwork and episode descriptions. CastHawk remembers where you are in every show and lines up the next episode.",
             PrimaryAction = "Add TV folder",
             Kpis = ["Shows", "Episodes", "Unwatched episodes", "In progress"],
             Features =
@@ -113,9 +113,9 @@ public static class ModuleCatalog
         },
         new()
         {
-            Key = "server", Title = "Castaway Server", Glyph = "", Section = "SERVER",
+            Key = "server", Title = "CastHawk Server", Glyph = "", Section = "SERVER",
             Tagline = "The server that holds and streams your media.",
-            Description = "Castaway Server runs on your own PC, NAS or home server, by itself or in Docker. It scans your media folders, keeps the library, and streams to this app and your other devices. Everything stays on hardware you own and it's completely free.",
+            Description = "CastHawk Server runs on your own PC, NAS or home server, by itself or in Docker. It scans your media folders, keeps the library, and streams to this app and your other devices. Everything stays on hardware you own and it's completely free.",
             PrimaryAction = "Connect to server",
             Kpis = ["Servers", "Libraries", "Storage used", "Status"],
             Columns = ["Server", "Address", "Version", "Libraries", "Status"],
@@ -133,7 +133,7 @@ public static class ModuleCatalog
         {
             Key = "remote", Title = "Remote Access", Glyph = "",
             Tagline = "Watch your library away from home.",
-            Description = "Stream from your Castaway server when you're out of the house, without paying for a relay. Castaway helps you set up a secure connection, and lowers the quality automatically on slow connections.",
+            Description = "Stream from your CastHawk server when you're out of the house, without paying for a relay. CastHawk helps you set up a secure connection, and lowers the quality automatically on slow connections.",
             PrimaryAction = "Set up remote access",
             Kpis = ["Remote access", "Upload speed", "Remote streams", "Quality limit"],
             Columns = ["Method", "Address", "Secure", "Status"],

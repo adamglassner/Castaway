@@ -1,7 +1,7 @@
 <Window x:Class="Castaway.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Castaway"
+        Title="CastHawk"
         Icon="pack://application:,,,/Assets/castaway.ico"
         Width="1400" Height="900" MinWidth="1040" MinHeight="660"
         WindowStartupLocation="CenterScreen"
@@ -24,20 +24,20 @@
                            RenderOptions.BitmapScalingMode="HighQuality" VerticalAlignment="Center" />
                     <TextBlock FontFamily="{StaticResource DisplayFont}" FontSize="21" FontWeight="Black"
                                Foreground="{DynamicResource Brush.SidebarText}" VerticalAlignment="Center">
-                        <Run Text="CAST" /><Run Text="AWAY" Foreground="{DynamicResource Brush.Accent}" />
+                        <Run Text="CAST" /><Run Text="HAWK" Foreground="{DynamicResource Brush.Accent}" />
                     </TextBlock>
                 </StackPanel>
 
                 <!-- Bottom: server status, theme, settings -->
                 <StackPanel DockPanel.Dock="Bottom">
                     <Border Background="{DynamicResource Brush.SidebarCard}" CornerRadius="8" Padding="14,12" Margin="0,10,0,10"
-                            ToolTip="Connecting to your own Castaway server is coming soon.">
+                            ToolTip="Connecting to your own CastHawk server is coming soon.">
                         <StackPanel>
                             <StackPanel Orientation="Horizontal">
                                 <Ellipse Width="8" Height="8" Fill="{DynamicResource Brush.SidebarLabel}" Margin="0,0,8,0" VerticalAlignment="Center" />
                                 <TextBlock Text="No server connected" FontWeight="SemiBold" Foreground="{DynamicResource Brush.SidebarText}" />
                             </StackPanel>
-                            <TextBlock Text="Castaway Server, which holds and streams your media, is coming soon."
+                            <TextBlock Text="CastHawk Server, which holds and streams your media, is coming soon."
                                        FontSize="12" Margin="0,6,0,0" TextWrapping="Wrap" LineHeight="17"
                                        Foreground="{DynamicResource Brush.SidebarLabel}" />
                         </StackPanel>
@@ -141,7 +141,7 @@
                     BorderThickness="0,1,0,0" Padding="18,6">
                 <DockPanel>
                     <TextBlock DockPanel.Dock="Right" Style="{StaticResource Muted}" FontSize="11.5"
-                               Text="Castaway Server (self-hosted, Docker): coming soon" />
+                               Text="CastHawk Server (self-hosted, Docker): coming soon" />
                     <TextBlock x:Name="StatusText" Style="{StaticResource Muted}" FontSize="11.5" />
                 </DockPanel>
             </Border>

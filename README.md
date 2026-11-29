@@ -1,14 +1,14 @@
-# Castaway
+# CastHawk
 
-<img src="assets/castaway-256.png" width="96" align="right" alt="Castaway icon" />
+<img src="assets/castaway-256.png" width="96" align="right" alt="CastHawk icon" />
 
 **A free, self-hosted media server and player for your own movies and shows, in the spirit of Plex and Jellyfin.**
-Made by Bytehawk Studio.
+Made by Bytehawk Studio. (Formerly called Castaway; the GitHub repo keeps that name.)
 
-Run Castaway Server on your own PC, NAS or home server (on its own or in Docker), point it at your movie and TV
+Run CastHawk Server on your own PC, NAS or home server (on its own or in Docker), point it at your movie and TV
 folders, and watch your library from anywhere: at home or away. No subscriptions, no paid tiers.
 
-> **Status: early preview (v0.1.0), Windows only.** This is the player app's shell: the window, sidebar,
+> **Status: early preview (v0.1.1), Windows only.** This is the player app's shell: the window, sidebar,
 > light and dark mode and settings work, Home shows the planned layout with made-up sample titles, and every
 > other section is a "coming soon" page describing what it will do. There is no server yet, so nothing plays.
 
@@ -23,7 +23,7 @@ folders, and watch your library from anywhere: at home or away. No subscriptions
 | Documentaries | Coming soon |
 | Stand-Up | Coming soon |
 | Anime | Coming soon |
-| Castaway Server | Coming soon (the server that holds and streams your media, Docker-ready) |
+| CastHawk Server | Coming soon (the server that holds and streams your media, Docker-ready) |
 | Remote Access | Coming soon (watch away from home over Tailscale, Cloudflare Tunnel or port forwarding) |
 | Activity | Coming soon (who's watching what, right now) |
 | Appearance | Works: light / dark mode from the sidebar, or Settings → Appearance → "Match Windows". |
@@ -37,20 +37,20 @@ Windows 10/11 (x64). Install it from the **[Bytehawk Studio Launcher](https://gi
 which downloads the newest release, installs it and keeps it up to date. Or get it from the
 [latest release](../../releases/latest):
 
-- **`Castaway-<version>-Setup.exe`**: installer with Start Menu shortcut, optional desktop shortcut and an
+- **`CastHawk-<version>-Setup.exe`**: installer with Start Menu shortcut, optional desktop shortcut and an
   uninstaller. Installs just for you by default (no administrator prompt).
-- **`Castaway-<version>-win-x64.zip`**: portable. Unzip anywhere and run `Castaway.exe`.
+- **`CastHawk-<version>-win-x64.zip`**: portable. Unzip anywhere and run `CastHawk.exe`.
 
-Neither needs .NET installed. Settings are saved in `%AppData%\Castaway\`.
+Neither needs .NET installed. Settings are saved in `%AppData%\CastHawk\` (an older `%AppData%\Castaway\` folder is moved there automatically).
 
 ## Releasing a new version
 
-Change `<Version>` in `src/Castaway.Desktop/Castaway.Desktop.csproj` (for example to `0.1.1`), add a
+Change `<Version>` in `src/Castaway.Desktop/Castaway.Desktop.csproj` (for example to `0.1.2`), add a
 [CHANGELOG](CHANGELOG.md) entry and push to `main`. GitHub Actions ([build-release.yml](.github/workflows/build-release.yml))
 then, on a Windows machine:
 
 1. builds the single-file exe, the portable zip and the installer,
-2. runs the self-test (`Castaway.exe --self-test result.txt`): every page in light and dark, plus navigation checks,
+2. runs the self-test (`CastHawk.exe --self-test result.txt`): every page in light and dark, plus navigation checks,
 3. silently installs the Setup .exe to a custom folder (the way the launcher does), starts it, and uninstalls it,
 4. takes light/dark screenshots (attached to the run as artifacts),
 5. publishes GitHub Release `v<version>` with the Setup .exe and the zip.
@@ -65,8 +65,8 @@ Requirements: Windows 10/11, the [.NET 8 SDK](https://dotnet.microsoft.com/downl
 
 - Run from source: double-click `run.bat`, run `dotnet run --project src\Castaway.Desktop`, or open `Castaway.sln`
   in Visual Studio 2022 and press F5.
-- Build everything: `.\build.ps1` makes `dist\Castaway.exe`, `dist\Castaway-<version>-win-x64.zip` and
-  `dist\Castaway-<version>-Setup.exe`. Use `-SkipInstaller` to skip Inno Setup.
+- Build everything: `.\build.ps1` makes `dist\CastHawk.exe`, `dist\CastHawk-<version>-win-x64.zip` and
+  `dist\CastHawk-<version>-Setup.exe`. Use `-SkipInstaller` to skip Inno Setup.
 
 Command-line options: `--page <section>` opens a page at startup (for example `--page movies` or `--page settings`),
 and `--self-test <file>` runs the checks above and exits with the number of failures.
@@ -82,7 +82,7 @@ src/Castaway.Desktop/
   Models/                ModuleCatalog.cs — every section, its planned features
   Views/                 HomeView (sample-title preview), ComingSoonView, SettingsView
   Services/              settings, Windows theme detection, toast helper, self-test
-installer/Castaway.iss   Inno Setup script (+ wizard images)
+installer/CastHawk.iss   Inno Setup script (+ wizard images)
 build.ps1                exe + portable zip + installer
 .github/workflows/       CI: build, self-test, installer test, screenshots, release
 design/                  the library view mockup this is built from
@@ -101,7 +101,7 @@ The look comes from the library view mockup in [`design/library-mockup.html`](de
 
 ## Roadmap
 
-1. Castaway Server: scan movie and TV folders, match posters and details, stream to the app (runs on its own or in Docker)
+1. CastHawk Server: scan movie and TV folders, match posters and details, stream to the app (runs on its own or in Docker)
 2. Movies and TV Shows libraries in the app, with playback and Continue Watching
 3. Kids & Family, Documentaries, Stand-Up and Anime libraries, and profiles
 4. Remote access and on-the-fly video conversion (FFmpeg)

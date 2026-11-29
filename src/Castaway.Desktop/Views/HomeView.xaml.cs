@@ -8,8 +8,8 @@ using Castaway.Services;
 namespace Castaway.Views;
 
 /// <summary>
-/// The Home preview from the Castaway mockup. Every title here is made up; the real library
-/// arrives with Castaway Server.
+/// The Home preview from the CastHawk mockup. Every title here is made up; the real library
+/// arrives with CastHawk Server.
 /// </summary>
 public partial class HomeView : UserControl
 {

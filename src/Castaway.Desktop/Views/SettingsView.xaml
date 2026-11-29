@@ -23,10 +23,10 @@
                     <TextBlock Text="CASTAWAY SERVER" Style="{StaticResource SectionLabel}" />
                 </DockPanel>
                 <TextBlock Style="{StaticResource Muted}" Margin="0,0,0,12"
-                           Text="Castaway plays media from a Castaway Server that you run on your own PC, NAS or home server (on its own or in Docker). Connect to it here." />
+                           Text="CastHawk plays media from a CastHawk Server that you run on your own PC, NAS or home server (on its own or in Docker). Connect to it here." />
                 <DockPanel>
                     <Button DockPanel.Dock="Right" Content="Connect" Style="{StaticResource PrimaryButton}" Margin="10,0,0,0"
-                            Click="Soon_Click" Tag="Connecting to a Castaway server" />
+                            Click="Soon_Click" Tag="Connecting to a CastHawk server" />
                     <Button DockPanel.Dock="Right" Content="Find on my network" Style="{StaticResource GhostButton}" Margin="10,0,0,0"
                             Click="Soon_Click" Tag="Finding servers on your network" />
                     <TextBox Text="http://192.168.1.10:8420" IsEnabled="False" AutomationProperties.Name="Server address" />

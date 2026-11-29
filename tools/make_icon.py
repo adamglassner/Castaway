@@ -1,7 +1,7 @@
-"""Generates the Castaway icon: src/Castaway.Desktop/Assets/castaway.ico + .png and assets/castaway-256.png / -512.png.
+"""Generates the CastHawk icon: src/Castaway.Desktop/Assets/castaway.ico + .png and assets/castaway-256.png / -512.png.
 Run: python tools/make_icon.py   (needs Pillow)
 
-A charcoal rounded tile with an amber play button riding on two waves (cast away, out to sea).
+A charcoal rounded tile with an amber play button riding on two waves (casting your library out to every screen).
 """
 from PIL import Image, ImageDraw, ImageFilter
 import math, os
